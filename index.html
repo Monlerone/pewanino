@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#2f343a" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <title>Piano PWA — Minimal</title>
+  <style>
+    html,body{height:100%;margin:0;background:#2f343a;color:#e5e9f0;font-family:system-ui,Roboto,Segoe UI,sans-serif}
+    .wrap{height:100%;display:grid;place-items:center}
+    .stage{width:min(94vw,1000px);}
+    #pianoSvg{width:100%;height:auto;display:block;user-select:none;touch-action:manipulation;filter:drop-shadow(0 8px 28px rgba(0,0,0,.35))}
+    .key-active{filter:brightness(1.2)}
+    .install{position:fixed;right:12px;bottom:12px;display:none;padding:10px 14px;border:none;border-radius:12px;background:#4f46e5;color:#fff;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+  </style>
+  <body>
+    <div class="wrap">
+      <div class="stage">
+        <div id="pianoContainer"></div>
+      </div>
+    </div>
+    <button id="installBtn" class="install">Установить</button>
+    <script src="sw-register.js"></script>
+    <script src="synth.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
